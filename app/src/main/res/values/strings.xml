@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bloqueador de Ligações</string>
+
+    <string name="status_ativo">✅ Ativo. Ligações de números fora da sua agenda são recusadas antes de tocar.</string>
+    <string name="status_pausado">⏸ Pausado. Todas as ligações estão passando.</string>
+    <string name="status_falta_permissao">⚠️ Faltam permissões. Conclua os dois passos abaixo.</string>
+
+    <string name="passo1">Passo 1: ler a agenda</string>
+    <string name="contatos_pedir">Permitir acesso aos contatos</string>
+    <string name="contatos_ok">✓ Acesso aos contatos concedido</string>
+
+    <string name="passo2">Passo 2: app de triagem de chamadas</string>
+    <string name="triagem_pedir">Definir como app de triagem</string>
+    <string name="triagem_ok">✓ Definido como app de triagem</string>
+
+    <string name="sw_ativo">Bloqueio ligado</string>
+    <string name="sw_ocultos">Bloquear também números ocultos</string>
+
+    <string name="historico_vazio">Nenhuma ligação bloqueada ainda.</string>
+    <string name="historico">Ligações bloqueadas: %1$d\nÚltima: %2$s em %3$s</string>
+
+    <string name="rodape">As ligações bloqueadas continuam no histórico de chamadas do telefone. Não é preciso deixar este app aberto: ele funciona em segundo plano sem gastar bateria.</string>
+</resources>
