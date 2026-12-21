@@ -2,6 +2,41 @@
 
 App Android que recusa, **antes de tocar**, ligações de números que não estão na sua agenda.
 
+## Download
+
+📦 **[Baixar o APK (v1.0, 34 KB)](https://github.com/brenoml/BloqueadorDeLigacoes/releases/latest)** para Android 10 ou superior.
+
+O APK é instalado manualmente: ele não está na Play Store.
+
+## Passo a passo da instalação
+
+> Telas ilustrativas. As telas do sistema (download, Arquivos e instalação) mudam um pouco de uma marca de celular para outra.
+>
+> Também em PDF, para ver como carrossel: [BloqueadorDeLigacoes-passo-a-passo.pdf](docs/passo-a-passo/BloqueadorDeLigacoes-passo-a-passo.pdf).
+
+<table>
+<tr>
+<td><img src="docs/passo-a-passo/01.png" width="260" alt="Passo 1: baixe o APK na página de Releases"></td>
+<td><img src="docs/passo-a-passo/02.png" width="260" alt="Passo 2: confirme o download"></td>
+<td><img src="docs/passo-a-passo/03.png" width="260" alt="Passo 3: abra a pasta Download e toque no APK"></td>
+</tr>
+<tr>
+<td><img src="docs/passo-a-passo/04.png" width="260" alt="Passo 4: permita instalar desta fonte"></td>
+<td><img src="docs/passo-a-passo/05.png" width="260" alt="Passo 5: toque em Instalar"></td>
+<td><img src="docs/passo-a-passo/06.png" width="260" alt="Passo 6: abra o app"></td>
+</tr>
+<tr>
+<td><img src="docs/passo-a-passo/07.png" width="260" alt="Passo 7: permita o acesso aos contatos"></td>
+<td><img src="docs/passo-a-passo/08.png" width="260" alt="Passo 8: confirme a permissão"></td>
+<td><img src="docs/passo-a-passo/09.png" width="260" alt="Passo 9: defina como app de triagem"></td>
+</tr>
+<tr>
+<td><img src="docs/passo-a-passo/10.png" width="260" alt="Passo 10: defina como padrão"></td>
+<td><img src="docs/passo-a-passo/11.png" width="260" alt="Passo 11: bloqueio ativo, pode fechar o app"></td>
+<td><img src="docs/passo-a-passo/12.png" width="260" alt="Passo 12: ligações bloqueadas no histórico"></td>
+</tr>
+</table>
+
 ## Como funciona
 
 - Usa a API oficial do Android para triagem de chamadas, o `CallScreeningService`, disponível no Android 10 ou superior.
@@ -33,6 +68,15 @@ App Android que recusa, **antes de tocar**, ligações de números que não est�
    2. **Definir como app de triagem.** O Android pergunta se o "Bloqueador de Ligações" pode ser o app de identificação de chamadas e spam: aceite.
 
 Para gerar um APK e instalar sem cabo, use **Build → Build App Bundle(s) / APK(s) → Build APK(s)**. O arquivo sai em `app/build/outputs/apk/`.
+
+Pelo terminal, com o JDK do Android Studio:
+
+```powershell
+$env:JAVA_HOME = "C:\Program Files\Android\Android Studio\jbr"
+.\gradlew.bat assembleRelease
+```
+
+Versões usadas: Android Gradle Plugin 9.5 (com Kotlin embutido), Gradle 9.9, compileSdk 37 e minSdk 29.
 
 ## Observações
 
